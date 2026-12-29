@@ -1,0 +1,63 @@
+# ============================================
+# Environment & Secrets (NEVER commit!)
+# ============================================
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Firebase / Push / Signing credentials
+google-services.json
+**/google-services.json
+GoogleService-Info.plist
+**/GoogleService-Info.plist
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+credentials.json
+**/credentials.json
+firebase-adminsdk*.json
+
+# ============================================
+# Runtime Data (SQLite DB & Uploaded Photos)
+# ============================================
+data/
+server/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+uploads/
+server/uploads/
+
+# ============================================
+# Node / Build / Expo Artifacts
+# ============================================
+node_modules/
+**/node_modules/
+dist/
+server/dist/
+build/
+.expo/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/android/
+mobile/ios/
+*.apk
+*.aab
+*.ipa
+*.tsbuildinfo
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+coverage/

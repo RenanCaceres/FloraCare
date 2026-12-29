@@ -61,6 +61,7 @@ module.exports = ({ config }) => ({
     [
       'expo-notifications',
       {
+        icon: './assets/notification-icon.png',
         color: '#2D6A4F',
       },
     ],
